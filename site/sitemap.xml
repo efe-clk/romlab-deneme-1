@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+  <url>
+    <loc>https://romlab.dev/tr/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://romlab.dev/tr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://romlab.dev/en/"/>
+  </url>
+  <url>
+    <loc>https://romlab.dev/en/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://romlab.dev/tr/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://romlab.dev/en/"/>
+  </url>
+  <url>
+    <loc>https://romlab.dev/tr/projeler/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://romlab.dev/tr/projeler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://romlab.dev/en/projects/"/>
+  </url>
+  <url>
+    <loc>https://romlab.dev/en/projects/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://romlab.dev/tr/projeler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://romlab.dev/en/projects/"/>
+  </url>
+  <url>
+    <loc>https://romlab.dev/tr/haberler/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://romlab.dev/tr/haberler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://romlab.dev/en/news/"/>
+  </url>
+  <url>
+    <loc>https://romlab.dev/en/news/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://romlab.dev/tr/haberler/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://romlab.dev/en/news/"/>
+  </url>
+  <url>
+    <loc>https://romlab.dev/tr/haberler/romlab-yayinda/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://romlab.dev/tr/haberler/romlab-yayinda/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://romlab.dev/en/news/romlab-is-live/"/>
+  </url>
+  <url>
+    <loc>https://romlab.dev/en/news/romlab-is-live/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://romlab.dev/tr/haberler/romlab-yayinda/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://romlab.dev/en/news/romlab-is-live/"/>
+  </url>
+  <url>
+    <loc>https://romlab.dev/tr/hakkinda/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://romlab.dev/tr/hakkinda/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://romlab.dev/en/about/"/>
+  </url>
+  <url>
+    <loc>https://romlab.dev/en/about/</loc>
+    <xhtml:link rel="alternate" hreflang="tr" href="https://romlab.dev/tr/hakkinda/"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://romlab.dev/en/about/"/>
+  </url>
+</urlset>
