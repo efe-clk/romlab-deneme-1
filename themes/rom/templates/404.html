@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block main %}
+<section class="wrap not-found" data-pagefind-ignore>
+<p class="big" aria-hidden="true">404</p>
+<h1>{{ page.title }}</h1>
+{% if page.summary %}<p class="lead">{{ page.summary }}</p>{% endif %}
+<p><a class="btn btn-primary" href="{{ home }}">{{ site.menus.main[0].title }}</a></p>
+</section>
+{% endblock %}

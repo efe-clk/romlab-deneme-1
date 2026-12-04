@@ -1,0 +1,20 @@
+<header class="site-header" data-pagefind-ignore>
+<div class="wrap bar">
+<a class="brand" href="{{ home }}" aria-label="romlab.dev"><span class="brand-mark" aria-hidden="true"></span><span>rom<b>lab</b></span></a>
+<nav class="nav" aria-label="{{ t('menu') }}">
+{% for item in site.menus.main %}{% set href = url(item.url) %}<a href="{{ href }}"{% if href == page.url or (href != home and page.url is startingwith(href)) %} aria-current="page"{% endif %}>{{ item.title }}</a>
+{% endfor %}</nav>
+<div class="tools">
+{% if search %}<link rel="stylesheet" href="{{ search }}pagefind-component-ui.css">
+<script src="{{ search }}pagefind-component-ui.js" type="module"></script>
+<pagefind-modal-trigger class="search-trigger" compact placeholder="{{ t('search') }}"></pagefind-modal-trigger>
+<pagefind-modal reset-on-close></pagefind-modal>
+{% endif %}{% include "partials/theme-toggle.html" %}
+<a class="lang" href="{{ other_href }}" hreflang="{{ other }}" lang="{{ other }}" title="{{ t('other_lang') }}">{{ other | upper }}</a>
+<button class="menu-btn" type="button" popovertarget="mobile-menu" aria-label="{{ t('menu') }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+</div>
+</div>
+<nav id="mobile-menu" class="menu-pop" popover aria-label="{{ t('menu') }}">
+{% for item in site.menus.main %}{% set href = url(item.url) %}<a href="{{ href }}"{% if href == page.url or (href != home and page.url is startingwith(href)) %} aria-current="page"{% endif %}>{{ item.title }}</a>
+{% endfor %}</nav>
+</header>

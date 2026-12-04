@@ -1,0 +1,10 @@
+{#- site.toml'daki [[extra.projects]] listesi: canlı olanlar önce. -#}
+<ul class="cards" role="list">
+{% for status in ["live", "soon"] %}{% for p in site.extra.projects if p.status == status %}<li>
+{% if p.status == "live" %}<a class="card spot reveal" href="{{ p.url }}">{% else %}<div class="card spot reveal">{% endif %}
+<h{{ hl | default(3) }}>{{ p.name }} <span class="badge{% if p.status == 'live' %} badge-live{% endif %}" data-pagefind-ignore>{{ t("projects." ~ p.status) }}</span></h{{ hl | default(3) }}>
+<p>{{ p[lang] }}</p>
+<span class="meta" data-pagefind-ignore>{{ p.host }}{% if p.status == "live" %} ↗{% endif %}</span>
+{% if p.status == "live" %}</a>{% else %}</div>{% endif %}
+</li>
+{% endfor %}{% endfor %}</ul>

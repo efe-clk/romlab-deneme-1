@@ -1,10 +1,13 @@
 {
   "compilerOptions": {
     "target": "es2022",
-    "lib": ["es2022", "dom", "dom.iterable"],
+    "module": "es2022",
+    "moduleDetection": "auto",
+    "lib": ["es2023", "dom", "dom.iterable"],
     "strict": true,
+    "noUncheckedIndexedAccess": true,
     "rootDir": "src",
-    "outDir": "site/assets/js",
+    "outDir": "themes/rom/assets/js",
     "removeComments": true,
     "skipLibCheck": true
   },

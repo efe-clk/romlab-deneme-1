@@ -1,0 +1,10 @@
+{#- Haber listesi: `items` dahil eden şablonda verilir. -#}
+<div class="news reveal">
+{% for item in items %}<article class="news-item">
+<time datetime="{{ item.date }}">{{ item.date | date(t("date")) }}</time>
+<div>
+<h{{ hl | default(3) }}><a href="{{ item.url }}">{{ item.title }}</a></h{{ hl | default(3) }}>
+{% if item.summary %}<p>{{ item.summary }}</p>{% endif %}
+</div>
+</article>
+{% endfor %}</div>

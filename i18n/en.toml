@@ -1,0 +1,60 @@
+# Interface words (English). In templates: {{ t("key") }}
+skip = "Skip to content"
+menu = "Menu"
+search = "Search"
+date = "[month repr:long] [day padding:none], [year]"
+rss = "Follow via RSS"
+all_news = "All news"
+all_projects = "See all"
+back_news = "News"
+other_lang = "Türkçe"
+
+[theme]
+label = "Theme"
+system = "System"
+light = "Light"
+dark = "Dark"
+
+[hero]
+kicker = "Republic of Makers"
+title_a = "The republic"
+title_b = "of makers."
+cta = "Browse projects"
+cta2 = "What is ROM?"
+
+[areas]
+kicker = "Areas"
+title = "What do we do?"
+lead = "From idea to working product: three areas where we get our hands dirty."
+software = "Software"
+software_text = "Tools, web apps and command-line programs. From Rust to the web."
+hardware = "Hardware"
+hardware_text = "Embedded systems, microcontrollers, circuits and prototypes."
+infra = "Infrastructure"
+infra_text = "Services running on our own servers, under our own control."
+
+[projects]
+kicker = "Projects"
+title = "Community projects"
+live = "live"
+soon = "soon"
+
+[principles]
+kicker = "Principles"
+title = "How we work"
+
+[news]
+kicker = "News"
+title = "Latest updates"
+
+[faq]
+kicker = "FAQ"
+title = "Frequently asked"
+q1 = "What is Republic of Makers?"
+a1 = "A community of people who build with software and hardware. romlab.dev is its home base."
+q2 = "Do I need an account to take part?"
+a2 = "No. Anyone can browse the site and projects freely. Optional membership will come later."
+q3 = "How do I search the site?"
+a3 = "Press the search button at the top right, or use Ctrl+K (⌘K on Mac)."
+q4 = "What is this site built with?"
+a4 = "The content is written in Typst and turned into a website with typst-for-web. It also works with JavaScript turned off."

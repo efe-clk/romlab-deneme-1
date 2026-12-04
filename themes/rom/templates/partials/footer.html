@@ -1,0 +1,10 @@
+<footer class="site-footer" data-pagefind-ignore>
+<div class="wrap">
+<span>© 2026 {{ site.title }}</span>
+<nav aria-label="Footer">
+{% for item in site.menus.main[1:] %}<a href="{{ url(item.url) }}">{{ item.title }}</a>
+{% endfor %}{% set news_feed = url("/haberler/rss.xml" if lang == "tr" else "/en/news/rss.xml") %}<a href="{{ news_feed }}">RSS</a>
+<a href="{{ other_href }}" hreflang="{{ other }}" lang="{{ other }}">{{ t("other_lang") }}</a>
+</nav>
+</div>
+</footer>

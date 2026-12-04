@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block main %}
+{% set kicker = t("projects.kicker") %}
+{% include "partials/page-head.html" %}
+<section class="wrap section-tight">
+{% set hl = 2 %}{% include "partials/project-cards.html" %}
+{% if page.content %}<div class="prose note">{{ page.content }}</div>{% endif %}
+</section>
+{% endblock %}

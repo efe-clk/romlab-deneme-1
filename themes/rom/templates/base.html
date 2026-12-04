@@ -1,0 +1,29 @@
+{#- romlab.dev teması: bütün sayfaların iskeleti. -#}
+{%- set other = "en" if lang == "tr" else "tr" -%}
+{%- set other_href = page.translations[0].url if page.translations else url("/en/" if other == "en" else "/") -%}
+<!doctype html>
+<html lang="{{ lang }}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title and page.url != home %}{{ page.title }} · {% endif %}{{ site.title }}</title>
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" media="(prefers-color-scheme: light)" content="#faf8f4">
+<meta name="theme-color" media="(prefers-color-scheme: dark)" content="#0d0f14">
+<link rel="icon" href="{{ asset('images/favicon.svg') }}" type="image/svg+xml">
+<link rel="preload" href="{{ asset('fonts/space-grotesk-latin-wght-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{ asset('fonts/inter-latin-wght-normal.woff2') }}" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{ asset('css/main.css') }}">
+{#- Tema hafızası: ilk boyamadan önce çalışır. JS kapalıysa site yine çalışır. #}
+<script src="{{ asset('js/theme.js') }}"></script>
+{% include "tfw/head.html" %}{% block head %}{% endblock %}
+</head>
+<body>
+<a class="skip-link" href="#main">{{ t("skip") }}</a>
+{% include "partials/header.html" %}
+<main id="main" data-pagefind-body>
+{% block main %}{% endblock %}
+</main>
+{% include "partials/footer.html" %}
+</body>
+</html>

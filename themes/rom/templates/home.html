@@ -1,0 +1,76 @@
+{% extends "base.html" %}
+{% block head %}<script src="{{ asset('js/hero.js') }}" type="module"></script>{% endblock %}
+{% block main %}
+{%- set news = collections.haberler if collections.haberler is defined else collections.news -%}
+{%- set projects_url = url("/projeler/" if lang == "tr" else "/en/projects/") -%}
+{%- set about_url = url("/hakkinda/" if lang == "tr" else "/en/about/") -%}
+{%- set news_url = url("/haberler/" if lang == "tr" else "/en/news/") -%}
+
+<section class="hero" aria-labelledby="hero-title">
+<hero-canvas aria-hidden="true"><canvas></canvas></hero-canvas>
+<div class="wrap">
+<span class="kicker rise">{{ t("hero.kicker") }}</span>
+<h1 id="hero-title" class="rise">{{ t("hero.title_a") }} <em>{{ t("hero.title_b") }}</em></h1>
+<p class="lead rise">{{ page.summary }}</p>
+<div class="actions rise">
+<a class="btn btn-primary" href="{{ projects_url }}">{{ t("hero.cta") }} <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+<a class="btn btn-ghost" href="{{ about_url }}">{{ t("hero.cta2") }}</a>
+</div>
+</div>
+</section>
+
+<section class="section wrap" aria-labelledby="areas">
+<div class="section-head reveal">
+<div><span class="kicker">{{ t("areas.kicker") }}</span><h2 id="areas">{{ t("areas.title") }}</h2></div>
+<p>{{ t("areas.lead") }}</p>
+</div>
+<ul class="cards" role="list">
+{% for area, icon in [
+  ("software", "m8 7-5 5 5 5M16 7l5 5-5 5M14 4l-4 16"),
+  ("hardware", "M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4M8 6h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2z"),
+  ("infra", "M5 4h14a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2zM5 13h14a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-3a2 2 0 0 1 2-2zM7 7.5h.01M7 16.5h.01"),
+] %}<li class="card spot reveal">
+<span class="card-icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="{{ icon }}"/></svg></span>
+<h3>{{ t("areas." ~ area) }}</h3>
+<p>{{ t("areas." ~ area ~ "_text") }}</p>
+</li>
+{% endfor %}</ul>
+</section>
+
+<section class="section wrap" aria-labelledby="projects">
+<div class="section-head reveal">
+<div><span class="kicker">{{ t("projects.kicker") }}</span><h2 id="projects">{{ t("projects.title") }}</h2></div>
+<a class="more" href="{{ projects_url }}">{{ t("all_projects") }} →</a>
+</div>
+{% include "partials/project-cards.html" %}
+</section>
+
+<section class="section wrap" aria-labelledby="principles">
+<div class="section-head reveal">
+<div><span class="kicker">{{ t("principles.kicker") }}</span><h2 id="principles">{{ t("principles.title") }}</h2></div>
+</div>
+{#- Bu bölüm Typst'te yazıldı: content/index.typ #}
+<div class="reveal">{{ page.content }}</div>
+</section>
+
+{% if news %}<section class="section wrap" aria-labelledby="news">
+<div class="section-head reveal">
+<div><span class="kicker">{{ t("news.kicker") }}</span><h2 id="news">{{ t("news.title") }}</h2></div>
+<a class="more" href="{{ news_url }}">{{ t("all_news") }} →</a>
+</div>
+{% set items = news[:3] %}{% include "partials/news-list.html" %}
+</section>
+{% endif %}
+
+<section class="section wrap" aria-labelledby="faq">
+<div class="section-head reveal">
+<div><span class="kicker">{{ t("faq.kicker") }}</span><h2 id="faq">{{ t("faq.title") }}</h2></div>
+</div>
+<div class="faq reveal">
+{% for n in ["1", "2", "3", "4"] %}<details name="faq"{% if loop.first %} open{% endif %}>
+<summary>{{ t("faq.q" ~ n) }}</summary>
+<p>{{ t("faq.a" ~ n) }}</p>
+</details>
+{% endfor %}</div>
+</section>
+{% endblock %}

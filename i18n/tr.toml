@@ -1,0 +1,60 @@
+# Arayüz sözcükleri (Türkçe). Şablonlarda: {{ t("anahtar") }}
+skip = "İçeriğe geç"
+menu = "Menü"
+search = "Ara"
+date = "[day padding:none] [month repr:long] [year]"
+rss = "RSS ile takip et"
+all_news = "Tüm haberler"
+all_projects = "Tümünü gör"
+back_news = "Haberler"
+other_lang = "English"
+
+[theme]
+label = "Tema"
+system = "Sistem"
+light = "Açık"
+dark = "Koyu"
+
+[hero]
+kicker = "Republic of Makers"
+title_a = "Üretenlerin"
+title_b = "cumhuriyeti."
+cta = "Projelere göz at"
+cta2 = "ROM nedir?"
+
+[areas]
+kicker = "Alanlar"
+title = "Ne yapıyoruz?"
+lead = "Fikirden çalışan ürüne kadar, ellerimizi kirletmekten çekinmediğimiz üç alan."
+software = "Yazılım"
+software_text = "Araçlar, web uygulamaları, komut satırı programları. Rust'tan web'e kadar."
+hardware = "Donanım"
+hardware_text = "Gömülü sistemler, mikrodenetleyiciler, elektronik devreler ve prototipler."
+infra = "Altyapı"
+infra_text = "Kendi sunucularımızda, kendi kontrolümüzde çalışan servisler."
+
+[projects]
+kicker = "Projeler"
+title = "Topluluk projeleri"
+live = "yayında"
+soon = "yakında"
+
+[principles]
+kicker = "İlkeler"
+title = "Nasıl çalışıyoruz?"
+
+[news]
+kicker = "Haberler"
+title = "Son gelişmeler"
+
+[faq]
+kicker = "SSS"
+title = "Sık sorulanlar"
+q1 = "Republic of Makers nedir?"
+a1 = "Yazılım ve donanımla üreten insanların topluluğu. romlab.dev de bu topluluğun ana merkezi."
+q2 = "Katılmak için üye olmak gerekiyor mu?"
+a2 = "Hayır. Siteyi ve projeleri herkes özgürce gezebilir. İsteğe bağlı üyelik ileride eklenecek."
+q3 = "Sitede nasıl arama yaparım?"
+a3 = "Sağ üstteki arama düğmesine bas ya da klavyede Ctrl+K (Mac'te ⌘K) kısayolunu kullan."
+q4 = "Bu site neyle yapıldı?"
+a4 = "İçerik Typst ile yazılıyor ve typst-for-web ile web sitesine çevriliyor. JavaScript kapalıyken de çalışıyor."

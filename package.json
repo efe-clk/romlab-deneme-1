@@ -1,13 +1,13 @@
 {
-  "name": "romlab-dev",
+  "name": "romlab-tfw",
   "version": "1.0.0",
-  "description": "romlab.dev — Republic of Makers ana sitesi",
+  "private": true,
+  "description": "romlab.dev — typst-for-web ile yazılmış Republic of Makers sitesi",
   "scripts": {
     "build": "tsc",
     "check": "tsc --noEmit"
   },
   "devDependencies": {
-    "typescript": "^7.0.2"
-  },
-  "private": true
+    "typescript": "^5.9.3"
+  }
 }

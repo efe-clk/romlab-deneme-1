@@ -1,0 +1,19 @@
+{% extends "base.html" %}
+{% block main %}
+{%- set news = collections.haberler if collections.haberler is defined else collections.news -%}
+{%- set is_news = page.date and news and page.url in (news | map(attribute="url") | list) -%}
+<article>
+{% if is_news %}
+{% set back = {"url": url("/haberler/" if lang == "tr" else "/en/news/"), "title": t("back_news")} %}
+{% set kicker = page.date | date(t("date")) %}
+{% else %}
+{% set kicker = site.title %}
+{% endif %}
+{% include "partials/page-head.html" %}
+<div class="wrap section-tight">
+<div class="prose">
+{{ page.content }}
+</div>
+</div>
+</article>
+{% endblock %}

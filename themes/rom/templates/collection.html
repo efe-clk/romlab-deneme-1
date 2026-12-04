@@ -1,0 +1,9 @@
+{% extends "base.html" %}
+{% block main %}
+{% set kicker = t("news.kicker") %}
+{% include "partials/page-head.html" %}
+<section class="wrap section-tight">
+{% set hl = 2 %}{% set items = paginator.pages %}{% include "partials/news-list.html" %}
+{% for feed in feeds if feed.format == "rss" %}<a class="rss" href="{{ feed.url }}"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M4 11a9 9 0 0 1 9 9M4 4a16 16 0 0 1 16 16"/><circle cx="5" cy="19" r="1"/></svg>{{ t("rss") }}</a>
+{% endfor %}</section>
+{% endblock %}

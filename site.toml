@@ -1,0 +1,69 @@
+# romlab.dev — Republic of Makers ana sitesi.
+# typst-for-web (tfw) ile derlenir. Bütün ayarlar: typst-for-web/docs/configuration.md
+schema_version = 1
+title = "Republic of Makers"
+author = "Republic of Makers"
+base_url = "https://romlab.dev"
+default_lang = "tr"
+languages = ["tr", "en"]
+theme = "rom"
+
+[menu]
+main = [
+  { title = "Ana sayfa", url = "/" },
+  { title = "Projeler", url = "/projeler/" },
+  { title = "Haberler", url = "/haberler/" },
+  { title = "Hakkında", url = "/hakkinda/" },
+]
+
+[lang.en]
+title = "Republic of Makers"
+menu.main = [
+  { title = "Home", url = "/en/" },
+  { title = "Projects", url = "/en/projects/" },
+  { title = "News", url = "/en/news/" },
+  { title = "About", url = "/en/about/" },
+]
+
+# Etiket/kategori sayfaları şimdilik yok.
+[taxonomies]
+
+[build]
+minify = true
+sitemap = true
+robots = true
+search = true
+
+[feeds]
+formats = ["atom", "rss"]
+limit = 20
+
+# Topluluk projeleri: yeni proje = yeni bir [[extra.projects]] bloğu.
+# status: "live" (yayında) ya da "soon" (yakında)
+[[extra.projects]]
+name = "spc26"
+url = "https://spc26.romlab.dev"
+host = "spc26.romlab.dev"
+status = "live"
+tr = "2026 akıllı telefonlarını yan yana karşılaştıran site. Samsung, Pixel ve Nothing."
+en = "A side-by-side comparison of 2026 smartphones. Samsung, Pixel and Nothing."
+
+[[extra.projects]]
+name = "Forum"
+url = "https://forum.romlab.dev"
+host = "forum.romlab.dev"
+status = "soon"
+tr = "Soru sormak, proje paylaşmak ve tartışmak için topluluk forumu."
+en = "A community forum to ask questions, share projects and discuss."
+
+[[extra.projects]]
+name = "Blog"
+url = "https://blog.romlab.dev"
+host = "blog.romlab.dev"
+status = "soon"
+tr = "Uzun yazılar, rehberler ve proje günlükleri."
+en = "Long-form posts, guides and project logs."
+
+[env.development]
+base_url = "http://localhost:1111"
+build = { drafts = true, future = true }

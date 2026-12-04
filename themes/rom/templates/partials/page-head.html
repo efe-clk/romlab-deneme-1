@@ -1,0 +1,8 @@
+<header class="page-head">
+<div class="wrap">
+{% if back is defined %}<a class="back" href="{{ back.url }}">← {{ back.title }}</a>
+{% endif %}<span class="kicker">{{ kicker }}</span>
+<h1>{{ page.title }}</h1>
+{% if page.summary %}<p class="lead">{{ page.summary }}</p>{% endif %}
+</div>
+</header>
